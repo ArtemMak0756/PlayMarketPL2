@@ -1,0 +1,18 @@
+{
+"name": "Velorandissimo – Świat mobilnych doświadczeń muzycznych",
+  "short_name": "Velorandissimo - Z",
+  "description": "Velorandissimo – przestrzeń mobilnych gier muzycznych. Odkryj dynamiczną rozgrywkę My Music Hero oraz inne inspirujące produkcje.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "pl",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./assets/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
